@@ -16,7 +16,7 @@ Type(Thread(", " collection))
 * `Thread` takes two arguments, a separator and a collection. It forms a string by taking each object and delimiting them with the provided separator.  
 
 ## Code Breakdown
-`REF 'IO', 'Util' FROM 'Runtime': References IO for `Type` and Util for `Collect` and `Thread`. `Concat` is built-in to the compiler.  
+`REF 'IO', 'Util' FROM 'Runtime'`: References IO for `Type` and Util for `Collect` and `Thread`. `Concat` is built-in to the compiler.  
 `Item collection = Collect("one", "two", "three")`: Makes a collection from `one`, `two`, and `three` and stores it in a variable called `collection`.  
 `collection = collection.Concat("four")`: Appends `four` to the end of `collection`.  
 `Type(Thread(", " collection))`: `Thread` here is used to put a `, ` (note the space) between each item in `collection`.  
