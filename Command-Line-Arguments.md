@@ -18,3 +18,7 @@ Provide the command line args by putting them after the name of the binary (e.g.
 ## Code Breakdown  
 `REF 'IO' FROM 'Runtime'`: References IO for the `Type` function.  
 `Type(Args.(Args.Num - 1))`: Prints the last argument provided.  
+
+---  
+
+Prev: [Collections](https://github.com/wessupermare/WCompiler/wiki/Collections)  
