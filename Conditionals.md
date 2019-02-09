@@ -39,5 +39,5 @@ If Read() = '5'
 
 ---  
 
-Prev: [Command Line Arguments](https://github.com/wessupermare/WCompiler/wiki/Command-Line-Arguments) 
+Prev: [Command Line Arguments](https://github.com/wessupermare/WCompiler/wiki/Command-Line-Arguments)  
 Next: [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
