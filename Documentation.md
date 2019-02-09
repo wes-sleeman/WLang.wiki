@@ -1,0 +1,1 @@
+The W language specification can be found [here](https://github.com/wessupermare/WCompiler/wiki/langspec).
