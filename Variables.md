@@ -1,6 +1,3 @@
-Prev: [Hello, World!](https://github.com/wessupermare/WCompiler/wiki/Hello,-World!)  
----  
-
 Variables are used for storing information. Maintaining state is crucial to building a useful program. This program will print a customised greeting message.  
 
 ## Code  
@@ -24,4 +21,5 @@ Type("Hello ", name)
 
 ---  
 
+Prev: [Hello, World!](https://github.com/wessupermare/WCompiler/wiki/Hello,-World!)  
 Next: [Collections](https://github.com/wessupermare/WCompiler/wiki/Collections)  
