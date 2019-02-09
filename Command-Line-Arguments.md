@@ -22,3 +22,4 @@ Provide the command line args by putting them after the name of the binary (e.g.
 ---  
 
 Prev: [Collections](https://github.com/wessupermare/WCompiler/wiki/Collections)  
+Next: [Conditionals](https://github.com/wessupermare/WCompiler/wiki/Conditionals)  
