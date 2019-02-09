@@ -7,6 +7,7 @@ REF 'IO', 'Util' FROM 'Runtime'
 Item collection = Collect("one", "two", "three")
 collection = collection.Concat("four")
 Type(Thread(", " collection))
+Type(collection.2)
 ```  
 
 ## Observations  
@@ -14,9 +15,11 @@ Type(Thread(", " collection))
 * Strings are a form of collection (a group of characters), so calling `.Concat` on a string will simply add to the end of it.  
 * `Collect` can build collections of collections (like the strings above).  
 * `Thread` takes two arguments, a separator and a collection. It forms a string by taking each object and delimiting them with the provided separator.  
+* Collections are indexed using a dot (`.`). If the indexer isn't an integer literal, it must be wrapped in parenthesis (e.g. `col.(2 + 3)` or `col.(ind)`).  
 
 ## Code Breakdown
 `REF 'IO', 'Util' FROM 'Runtime'`: References IO for `Type` and Util for `Collect` and `Thread`. `Concat` is built-in to the compiler.  
 `Item collection = Collect("one", "two", "three")`: Makes a collection from `one`, `two`, and `three` and stores it in a variable called `collection`.  
 `collection = collection.Concat("four")`: Appends `four` to the end of `collection`.  
 `Type(Thread(", " collection))`: `Thread` here is used to put a `, ` (note the space) between each item in `collection`.  
+`Type(collection.2)`: The `.2` means to take the _third_ (indexes count from zero) item from `collection`.
