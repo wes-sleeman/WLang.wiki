@@ -22,4 +22,9 @@ Type(collection.2)
 `Item collection = Collect("one", "two", "three")`: Makes a collection from `one`, `two`, and `three` and stores it in a variable called `collection`.  
 `collection = collection.Concat("four")`: Appends `four` to the end of `collection`.  
 `Type(Thread(", " collection))`: `Thread` here is used to put a `, ` (note the space) between each item in `collection`.  
-`Type(collection.2)`: The `.2` means to take the _third_ (indexes count from zero) item from `collection`.
+`Type(collection.2)`: The `.2` means to take the _third_ (indexes count from zero) item from `collection`.  
+
+---  
+
+Prev: [Variables](https://github.com/wessupermare/WCompiler/wiki/Variables)  
+Next: [Command Line Arguments](https://github.com/wessupermare/WCompiler/wiki/Command-Line-Arguments)  
