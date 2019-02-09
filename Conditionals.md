@@ -29,10 +29,15 @@ If Read() = '5'
 ## Code Breakdown  
 `REF 'IO' FROM 'Runtime'`: References IO for the `Type` function.  
 `Type("Enter '5' followed by enter.")`: Prompts the user for a response.  
-`If Read() = '5'`: Reads a line from the console and compares it to five.
-`[`: If they're equal...
-`	Type("Success!")`: Inform the user of success.
-`]`: Ends the if's 'True' block.
-`[`: If the input wasn't five...
-`	Type("Fail! Did you enter the correct data?")`: Inform the user of failure.
-`]`: End the if's 'False' block.
+`If Read() = '5'`: Reads a line from the console and compares it to five.  
+`[`: If they're equal...  
+`	Type("Success!")`: Inform the user of success.  
+`]`: Ends the if's 'True' block.  
+`[`: If the input wasn't five...  
+`	Type("Fail! Did you enter the correct data?")`: Inform the user of failure.  
+`]`: End the if's 'False' block.  
+
+---  
+
+Prev: [Command Line Arguments](https://github.com/wessupermare/WCompiler/wiki/Command-Line-Arguments) 
+Next: [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
