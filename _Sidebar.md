@@ -3,6 +3,7 @@
 [Variables](https://github.com/wessupermare/WCompiler/wiki/Variables)  
 [Collections](https://github.com/wessupermare/WCompiler/wiki/Collections)  
 [Command Line Arguments](https://github.com/wessupermare/WCompiler/wiki/Command-Line-Arguments)  
+[Conditionals](https://github.com/wessupermare/WCompiler/wiki/Conditionals)  
 
 # Docs  
 [Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
