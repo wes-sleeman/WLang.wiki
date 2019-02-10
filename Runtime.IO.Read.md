@@ -1,0 +1,16 @@
+# Read([filename])  
+> Reads the contents of a file. If no filename is provided, returns one line from STDOUT.  
+---  
+
+## Example  
+```
+REF 'IO' FROM 'Runtime'
+Type("Enter '5' followed by enter.")
+If Read() = '5' [ Type("Success!") ]
+```  
+
+---  
+* [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
+    * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
+        * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
+        * [Type](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Type)  
