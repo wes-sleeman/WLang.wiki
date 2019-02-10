@@ -7,8 +7,7 @@
 [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
 
 # Docs  
-[Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
-
+* [Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
         * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
