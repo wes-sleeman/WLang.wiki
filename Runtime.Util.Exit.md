@@ -1,0 +1,22 @@
+# Exit(ReturnCode)  
+> Terminates the application with the provided return code.  
+---  
+
+## Example  
+```
+REF 'Util' FROM 'Runtime'
+Exit(0)
+```  
+
+## Notes  
+* This will terminate the running application even if called from a library.
+
+---  
+
+* [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
+    * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
+    * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
+    * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
+        * [Exit](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util.Exit)  
+        * [Collect](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util.Collect)  
+        * [Thread](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util.Thread)  
