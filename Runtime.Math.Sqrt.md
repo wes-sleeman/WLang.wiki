@@ -4,8 +4,8 @@
 
 ## Example  
 ```
-REF 'Util' FROM 'Runtime'
-Exit(Sqrt(4)) ? Exits with code 2
+REF 'Math' FROM 'Runtime'
+Item x = Sqrt(4) ? x = 2
 ```  
 
 ---  
