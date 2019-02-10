@@ -12,5 +12,5 @@ Type("Hello, World!")
 ---  
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO) 
-        * [Type](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Type)  
         * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
+        * [Type](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Type)  
