@@ -5,5 +5,5 @@ The W compiler lacks any true built-in functions, so those are delegated to libr
 ## Modules
 * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
 * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
-* [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net)  
+* [Runtime.Net](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net)  
 * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
