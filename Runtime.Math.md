@@ -8,4 +8,5 @@ The Runtime.Math module contains commonly needed mathematical functions.
         * [Abs](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Abs)  
         * [Pow](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Pow)  
         * [Sqrt](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sqrt)  
+    * [Runtime.Net](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net)  
     * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
