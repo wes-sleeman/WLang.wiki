@@ -18,7 +18,7 @@
         * [Sqrt](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sqrt)  
     * [Runtime.Net](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net)  
         * [Wget](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net.Wget) 
-        * [Wpush](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net.Wpush) 
+        * [Wpost](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net.Wpost) 
     * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
         * [Exit](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util.Exit)  
         * [Collect](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util.Collect)  
