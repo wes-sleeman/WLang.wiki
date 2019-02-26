@@ -7,5 +7,5 @@ The Runtime.Net module contains functions for network operations.
     * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
     * [Runtime.Net](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net)  
         * [Wget](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net.Wget) 
-        * [Wpush](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net.Wpush) 
+        * [Wpost](https://github.com/wessupermare/WCompiler/wiki/Runtime.Net.Wpost) 
     * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
