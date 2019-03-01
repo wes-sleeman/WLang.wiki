@@ -5,6 +5,7 @@
 [Command Line Arguments](https://github.com/wessupermare/WCompiler/wiki/Command-Line-Arguments)  
 [Conditionals](https://github.com/wessupermare/WCompiler/wiki/Conditionals)  
 [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
+[Projections](https://github.com/wessupermare/WCompiler/wiki/Projections)  
 
 # Docs  
 * [Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
