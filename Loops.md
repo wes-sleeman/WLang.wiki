@@ -24,4 +24,5 @@ Repeat 11
 `]`: Closes the loop block.  
 
 ---  
-Prev: [Conditionals](https://github.com/wessupermare/WCompiler/wiki/Conditionals)  
+Prev: [Conditionals](https://github.com/wessupermare/WCompiler/wiki/Conditionals)
+Next: [Projections](https://github.com/wessupermare/WCompiler/wiki/Projections)    
