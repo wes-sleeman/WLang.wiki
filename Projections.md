@@ -14,5 +14,6 @@ Type(Thread(", " <[ Collect(0, 1, 2, 3, 4) => Pow($, 2) ]>))
 ## Code Breakdown  
 `REF 'IO', 'Util', 'Math' FROM 'Runtime'`: Imports IO for `Type`, Util for `Thread` and `Collect`, and Math for `Pow`.  
 `Type(Thread(", " <[ Collect(0, 1, 2, 3, 4) => Pow($, 2) ]>))`: Collects 0 through 4, projects them through a squaring function, delimits the values with commas, and outputs it to the screen.  
+
 ---  
-Prev: [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)    
+Prev: [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
