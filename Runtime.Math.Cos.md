@@ -1,5 +1,5 @@
 # Cos(value)  
-> Takes the cosine of the provided value in Radians
+> Takes the cosine of the provided value in Radians.  
 ---  
 
 ## Example  
