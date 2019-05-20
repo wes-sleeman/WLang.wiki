@@ -20,7 +20,7 @@ Type("Hello, World!")
     * `Runtime.dll`: This file contains useful functions like `Type()`.  
 
 ## Code Breakdown
-`REF 'IO' FROM 'Runtime'`: `REF` commands tell the compiler and runtime engine where to look for functions. In this case, we will be referencing the input/output (IO) function `Type`, so we need to hook in the IO module from the runtime.
+`REF 'IO' FROM 'Runtime'`: `REF` commands tell the compiler and runtime engine where to look for functions. In this case, we will be referencing the input/output (IO) function `Type`, so we need to hook in the IO module from the runtime.  
 `Type("Hello, World!")`: `Type` is a function in the runtime's IO module that prints data to the screen.  
 
 ---  
