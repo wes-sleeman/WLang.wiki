@@ -11,7 +11,7 @@ Type("Hello, World!")
 1. Create a new file called `HelloWorld.w` in your favorite text editor.  
 1. Copy the code sample above into the file.
 1. Open a command prompt window and navigate to the folder the `HelloWorld.w` file is in.  
-1. Type `WCompiler.exe HelloWorld.w` to compile and run the folder.
+1. Type `W HelloWorld.w` to compile and run the folder.
 
 ## Observations
 * While W isn't case sensitive, it's still good to practice typing things in an easily-readable format. Try to copy the code exactly.  
