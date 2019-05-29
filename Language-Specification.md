@@ -1,4 +1,4 @@
-An admittedly loose language specification is included below. Things in angle brackets are defined somewhere (except <Ident>, <IntLiteral>, <Property>, etc.). Things in unmarked curly braces are optional. Curly braces marked with an asterisk imply at least zero of the item in the braces. Curly braces marked with a plus imply at least one of the item in the braces. Parentheses are used for grouping; in short: pick one.
+An admittedly loose language specification is included below. Things in angle brackets are defined somewhere (except `<Ident>`, `<IntLiteral>`, `<Property>`, etc.). Things in unmarked curly braces are optional. Curly braces marked with an asterisk imply at least zero of the item in the braces. Curly braces marked with a plus imply at least one of the item in the braces. Parentheses are used for grouping; in short: pick one.
 
 ```
 Program		= {<Block>}
