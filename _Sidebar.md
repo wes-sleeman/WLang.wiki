@@ -13,6 +13,7 @@
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
         * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
         * [Type](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Type)  
+        * [Save](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Save)  
     * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
         * [Abs](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Abs)  
         * [Cos](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Cos)  
