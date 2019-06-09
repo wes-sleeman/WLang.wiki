@@ -1,5 +1,5 @@
-# Read([filename])  
-> Reads the contents of a file. If no filename is provided, returns one line from STDIN.  
+# Read([filename, [...]])  
+> Reads the contents of files. If no filename is provided, returns one line from STDIN.  
 ---  
 
 ## Example  
