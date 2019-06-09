@@ -11,6 +11,7 @@
 * [Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
+        * [Exists](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Exists)  
         * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
         * [Save](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Save)  
         * [Type](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Type)  
