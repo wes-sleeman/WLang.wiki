@@ -6,7 +6,7 @@
 ```
 REF 'IO' FROM 'Runtime'
 
-Exists("myfile.txt")
+FileExists("myfile.txt")
 ```  
 
 ---  
