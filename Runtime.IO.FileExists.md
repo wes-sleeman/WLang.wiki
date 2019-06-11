@@ -1,4 +1,4 @@
-# Exists(Path, ...)  
+# FileExists(Path, ...)  
 > Returns either a True/False value or a collection of True/False values based on the existance of the provided paths.  
 ---  
 
@@ -12,7 +12,7 @@ FileExists("myfile.txt")
 ---  
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO) 
-        * [Exists](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Exists)  
+        * [FileExists](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.FileExists)  
         * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
         * [Save](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Save)  
         * [Type](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Type)  
