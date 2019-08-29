@@ -21,7 +21,7 @@ Loop		= Repeat {<Expr>} [ {<LoopBlock>} ]
 Break		= Escape
 
 Import		= { <Reference> }
-Reference	= REF <Ident> { FROM <FilePath> }
+Reference	= REF (<FilePath> | <Ident> FROM <FilePath>)
 
 Func		= { Public } Func <Ident> [ {<Block>} ]
 
