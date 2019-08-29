@@ -20,10 +20,10 @@ If		= If <BooleanExpr> [ {<Block>} ] {[ {<Block>} ]}
 Loop		= Repeat {<Expr>} [ {<LoopBlock>} ]
 Break		= Escape
 
-Import		= { <Reference> }
+Import		= {<Reference>}
 Reference	= REF (<FilePath> | <Ident> FROM <FilePath>)
 
-Func		= { Public } Func <Ident> [ {<Block>} ]
+Func		= {Public} Func <Ident> [ {<Block>} ]
 
 Declaration	= Item <Ident> { = <Expr> }
 Assignment	= <Ident> = <Expr>
