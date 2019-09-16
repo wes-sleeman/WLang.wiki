@@ -1,4 +1,4 @@
-# Dedup(Data, ...)  
+# Dedup(Data, …)  
 > Deduplicates the provided data.  
 ---  
 
