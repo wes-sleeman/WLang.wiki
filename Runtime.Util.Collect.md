@@ -1,4 +1,4 @@
-# Collect(Data, ...)  
+# Collect(Data, …)  
 > Forms a collection from the provided data.  
 ---  
 
