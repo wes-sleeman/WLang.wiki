@@ -15,7 +15,7 @@ Type(collection.2)
 * Strings are a form of collection (a group of characters), so calling `.Concat` on a string will simply add to the end of it.  
 * `Collect` can build collections of collections (like the strings above).  
 * `Thread` takes two arguments, a separator and a collection. It forms a string by taking each object and delimiting them with the provided separator.  
-* Collections are indexed using a dot (`.`). If the indexer isn't an integer literal, it must be wrapped in parenthesis (e.g. `col.(2 + 3)` or `col.(ind)`).  
+* Collections are indexed using a dot (`.`). If the indexer isn't an integer literal, it must be wrapped in parentheses (e.g. `col.(2 + 3)` or `col.(ind)`). Be careful when double indexing. The compiler will treat `col.2.3` as index `2.3` of collection `col`. Use parentheses as needed to disambiguate.  
 
 ## Code Breakdown
 `REF 'IO', 'Util' FROM 'Runtime'`: References IO for `Type` and Util for `Collect` and `Thread`. `Concat` is built-in to the compiler.  
