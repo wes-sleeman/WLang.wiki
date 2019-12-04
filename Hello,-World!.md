@@ -11,7 +11,8 @@ Type("Hello, World!")
 1. Create a new file called `HelloWorld.w` in your favorite text editor.  
 1. Copy the code sample above into the file.
 1. Open a command prompt window and navigate to the folder the `HelloWorld.w` file is in.  
-1. Type `W /norun HelloWorld.w && dotnet HelloWorld.dll` to compile and run the program.
+1. Type `W HelloWorld.w` to compile and run the program.
+    * On Linux, use `W /norun HelloWorld.w && dotnet HelloWorld.dll` to avoid errors.
 
 ## Observations
 * While W isn't case sensitive, it's still good to practice typing things in an easily-readable format. Try to copy the code exactly.  
