@@ -14,7 +14,7 @@ Repeat 11
 ## Observations  
 * Notice that `Type` is here being passed three arguments. Type can accept any number of items.  
 * The Pow function truncates all non-integer powers.  
-* The iteration counter (`#`) will always be for the innermost loop in a nested loop structure.  
+* The iteration counter (`#`) will always be for the innermost loop in a nested loop structure. Store it in a variable if you need it in a nested loop.  
 
 ## Code Breakdown  
 `REF 'IO', 'Math' FROM 'Runtime'`: Imports IO for `Type` and Math for `Pow`.  
