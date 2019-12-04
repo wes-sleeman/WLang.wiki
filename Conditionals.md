@@ -16,7 +16,7 @@ If Read() = '5'
 	Type("Success!")
 ]
 [
-	Type("Fail! Did you enter the correct data.")
+	Type("Fail! Did you type the correct data?")
 ]
 ```  
 
