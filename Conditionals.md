@@ -24,7 +24,7 @@ If Read() = '5'
 * Note the lack of an `else` or similar keyword separating the two blocks. W doesn't need one.  
 * The function `Read()` pulls a full line of text from the console, so it waits for the user to press enter.  
 * The `'5'` is used as a string literal, but simply the numeral `5` would work as well. _W completely lacks a type system_.  
-* While W is whitespace-agnostic, recommended style is to put the square brackets on their own line indented to match the enclosing block. The inner block is indented one tab further.  
+* While W is whitespace-agnostic, recommended style is to put the square brackets on their own line indented to match the _enclosing_ (not the _enclosed_) block. The inner block is indented one tab further.  
 
 ## Code Breakdown  
 `REF 'IO' FROM 'Runtime'`: References IO for the `Type` function.  
