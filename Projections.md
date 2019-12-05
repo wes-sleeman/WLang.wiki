@@ -17,3 +17,4 @@ Type(Thread(", " <[ Collect(0, 1, 2, 3, 4) => Pow($, 2) ]>))
 
 ---  
 Prev: [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
+Next: [Dynamic Objects](https://github.com/wessupermare/WLang/wiki/Dynamic-Objects)  
