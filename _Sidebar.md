@@ -11,6 +11,9 @@
 # Docs  
 * [Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
+    * [Runtime.Class](https://github.com/wessupermare/WCompiler/wiki/Runtime.Class)  
+        * [Dynamic](https://github.com/wessupermare/WCompiler/wiki/Runtime.Class.Dynamic) 
+        * [Prop](https://github.com/wessupermare/WCompiler/wiki/Runtime.Class.Prop) 
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
         * [CurDir](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.CurDir)  
         * [Delete](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Delete)  
