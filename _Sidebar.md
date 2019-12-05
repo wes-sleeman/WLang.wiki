@@ -6,6 +6,7 @@
 [Conditionals](https://github.com/wessupermare/WCompiler/wiki/Conditionals)  
 [Loops](https://github.com/wessupermare/WCompiler/wiki/Loops)  
 [Projections](https://github.com/wessupermare/WCompiler/wiki/Projections)  
+[Dynamic Objects](https://github.com/wessupermare/WCompiler/wiki/Dynamic-Objects)
 
 # Docs  
 * [Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
