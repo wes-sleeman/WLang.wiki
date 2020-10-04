@@ -1,4 +1,4 @@
-# Wpost([url], [data], ...)  
+# Wpost(url, data, [...])  
 > POSTs data to the specified URL.
 ---  
 
