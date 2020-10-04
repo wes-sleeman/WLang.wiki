@@ -11,7 +11,6 @@ Item x = Pow(3, 2) ? x = 9
 ---  
 
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
-    * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
     * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
         * [Abs](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Abs)  
         * [Cos](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Cos)  
@@ -23,4 +22,3 @@ Item x = Pow(3, 2) ? x = 9
         * [Sqrt](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sqrt)  
         * [Sum](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sum)  
         * [Tan](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Tan)  
-    * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
