@@ -1,5 +1,5 @@
 # Type(Data, ...)  
-> Prints each item to the console without any separators, followed by a newline charater.  
+> Prints each item to the console without any separators, followed by a newline character.  
 ---  
 
 ## Example
@@ -14,7 +14,7 @@ Type("Hello, World!")
     * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO) 
         * [CurDir](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.CurDir)  
         * [Delete](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Delete)  
-        * [DirContents](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.DirContents)  
+        * [DirList](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.DirList)  
         * [FileExists](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.FileExists)  
         * [Read](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Read)  
         * [Save](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO.Save)  
