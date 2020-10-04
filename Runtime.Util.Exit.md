@@ -1,4 +1,4 @@
-# Exit(ReturnCode)  
+# Exit([ReturnCode])  
 > Terminates the application with the provided return code.  
 ---  
 
@@ -9,7 +9,8 @@ Exit(0)
 ```  
 
 ## Notes  
-* This will terminate the running application even if called from a library.
+* This will terminate the running application even if called from a library.  
+* Returns with zero if no code is provided.  
 
 ---  
 
