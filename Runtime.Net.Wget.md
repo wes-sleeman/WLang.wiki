@@ -1,4 +1,4 @@
-# Wget([url])  
+# Wget(url)  
 > Downloads the content at the specified URL.  
 ---  
 
