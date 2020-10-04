@@ -12,7 +12,6 @@ x = Sum(1, 3, "potato", 5, 7) ? x = "4potato57"
 ---  
 
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
-    * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
     * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
         * [Abs](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Abs)  
         * [Cos](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Cos)  
@@ -24,4 +23,3 @@ x = Sum(1, 3, "potato", 5, 7) ? x = "4potato57"
         * [Sqrt](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sqrt)  
         * [Sum](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sum)  
         * [Tan](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Tan)  
-    * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
