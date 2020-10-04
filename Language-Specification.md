@@ -4,17 +4,16 @@ An admittedly loose language specification is included below. Things in angle br
 Program		= {<Block>}
 Block		= { <FunctionCall> | <Conditional> | <Loop> | <Declaration> | <Assignment> | <Reference> | <Func> | <Break> }*
 
+BooleanExpr	= ( Not <BooleanExpr> | <Expr> )
+Boolean		= ( True | False )
 Expr		= <CompExpr> { <BoolOp> <CompExpr> }*
 CompExpr	= <MathExpr> { <IntOp> <MathExpr> }*
 MathExpr	= <Term> { (+ | -) <Term> }*
 Term		= <SignedFactor> { (* | / | % | \) <SignedFactor> }*
 SignedFactor	= { + | - } <Factor>
-Factor		= (<IntLiteral> | <Ident>{.<Property>} | <FunctionCall> | (<Expr>))
+Factor		= (<IntLiteral> | <Ident>{.<Property>} | <FunctionCall> | Not <BooleanExpr> | (<BooleanExpr>) | <Boolean> | <Projection> )
 IntOp		= ( > | >= | < | <= | = )
 BoolOp		= ( And / Or / & / | )
-
-BooleanExpr	= ( <Boolean> | Not <BooleanExpr> | <Expr> )
-Boolean		= ( True | False )
 
 If		= If <BooleanExpr> [ {<Block>} ] {[ {<Block>} ]}
 Loop		= Repeat {<Expr>} [ {<LoopBlock>} ]
@@ -30,4 +29,6 @@ Assignment	= <Ident> = <Expr>
 
 FunctionCall	= <Ident>({<Params>})
 Params		= { <Expr> | <Expr>, <Params> }
+
+Projection	= <[ <Expr> => <BooleanExpr> ]>
 ```
