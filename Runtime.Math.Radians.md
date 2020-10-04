@@ -11,7 +11,6 @@ Item x = Radians(180) ? x = 3.1415926535897931 ≈ π
 ---  
 
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
-    * [Runtime.IO](https://github.com/wessupermare/WCompiler/wiki/Runtime.IO)  
     * [Runtime.Math](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math)  
         * [Abs](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Abs)  
         * [Cos](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Cos)  
@@ -23,4 +22,3 @@ Item x = Radians(180) ? x = 3.1415926535897931 ≈ π
         * [Sqrt](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sqrt)  
         * [Sum](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Sum)  
         * [Tan](https://github.com/wessupermare/WCompiler/wiki/Runtime.Math.Tan)  
-    * [Runtime.Util](https://github.com/wessupermare/WCompiler/wiki/Runtime.Util)  
