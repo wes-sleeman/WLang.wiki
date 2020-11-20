@@ -10,7 +10,7 @@
 
 # Docs  
 * [Formal Language Spec](https://github.com/wessupermare/WCompiler/wiki/Language-Specification)  
-* [Default Properties](https://github.com/wessupermare/WCompiler/wiki/Default-Properties)  
+* [Default Properties](https://github.com/wessupermare/WLang/wiki/Default-Properties-&-Methods)  
 * [Runtime](https://github.com/wessupermare/WCompiler/wiki/Runtime)  
     * [Runtime.Class](https://github.com/wessupermare/WCompiler/wiki/Runtime.Class)  
         * [Dynamic](https://github.com/wessupermare/WCompiler/wiki/Runtime.Class.Dynamic)  
